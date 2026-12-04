@@ -1,16 +1,14 @@
 # WhatsApp Focused Read More Expander
 
-This script solves a specific frustration when reading long forwarded articles and digests in WhatsApp with a screen reader: **interrupted reading caused by inline "Read more" links.**
+Unravels all `"Read more"` links inside the currently focused WhatsApp message on demand via a user-assigned SandFly gesture or shortcut—ideal for long, multi-part news digests and forwarded articles.
 
-## What It Does
+## Why On-Demand Activation?
 
-* **Focused-Message Scope:** Expands `"Read more"` spans inside the currently focused WhatsApp message only, leaving surrounding chat messages untouched.
-* **Multi-Section Expansion:** Handles long multi-part digests (containing up to 20 cascading `"Read more"` links) in a single pass so you can read the entire article continuously.
-* **Zero Gestures Required:** Runs automatically when active in WhatsApp without claiming any touch gestures or keyboard shortcuts.
+In active channels with frequent long copy-pasted articles, expanding every message automatically while scrolling can slow down navigation. Triggering expansion via a bound gesture lets you swipe past messages at full speed and expand only the exact article you want to read.
 
 ## Setup & Usage
 
 1. Install **WhatsApp Focused Read More Expander** from `github.com/thetextsmith/sandfly-scripts` under **SandFly Settings > Scripts > Sources**.
-2. Open **SandFly Settings > Scripts**, tap the script, and toggle it **On**.
-3. Ensure its app scope is limited to **WhatsApp** (`com.whatsapp`) so it stays idle in all other apps.
-4. Open any WhatsApp chat and focus a long message—all `"Read more"` items inside that message expand silently.
+2. Open **SandFly Settings > Scripts**, tap **WhatsApp Focused Read More Expander**, and toggle it **On**.
+3. On the same script settings page, tap **Expand Read More in focused message** and assign your preferred gesture or keyboard shortcut.
+4. In WhatsApp, focus any truncated message and perform your assigned gesture—the script loops through all nested `"Read more"` links in that message until the full text is expanded.
