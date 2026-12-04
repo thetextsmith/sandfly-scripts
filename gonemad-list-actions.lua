@@ -21,13 +21,13 @@
 local manifest = {
   id = 'com.thetextsmith.gonemad-list-actions',
   name = 'GoneMAD List Actions',
-  version = '1.0',
+  version = '1.1',
   author = 'Ishe Chinyoka, The Textsmith',
   description = 'Skips the trailing context menu button when swiping left/right through GoneMAD lists (Artists, Albums, Songs, Folders) and exposes those menu items as swipe up/down actions activated with double-tap.',
   minApiVersion = 2,
   testedApiVersion = 6,
   apps = { 'gonemad.gmmp' },
-  permissions = { 'screen', 'actions', 'speech' },
+  permissions = { 'screen', 'actions', 'input', 'speech' },
   commands = {
     { id = 'next_item', title = 'Next list item', gesture = 'swipeRight' },
     { id = 'prev_item', title = 'Previous list item', gesture = 'swipeLeft' },
