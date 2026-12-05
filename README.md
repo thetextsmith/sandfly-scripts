@@ -14,10 +14,15 @@ Custom Lua scripts for the [SandFly Screen Reader](https://github.com/aaron-gh/s
 
 ## Available Scripts
 
-### WhatsApp Focused Read More Expander (`whatsapp-focused-readmore.lua`)
+### WhatsApp Clean Messages (`whatsappr_-clean_messages.lua`)
 Automatically finds and expands all `"Read more"` links inside the currently focused WhatsApp message—including long multi-section digests with up to 17+ nested `"Read more"` spans—without touching neighboring messages or requiring manual taps.
 
-* **Documentation & Usage:** [whatsapp-focused-readmore/README.md](whatsapp-focused-readmore/README.md)
+### Gonemad Actions (`gonemad_actions.lua`)
+
+This one is for the [Gonemad Music Player.](http://gonemadmusicplayer.blogspot.com/) Instead of swiping through both items and their context menu, 
+
+* **Gonemad Actions** makes it possible to just swipe through items such as folders, artists, albums and other items from left to right in Sandfly;
+* To access the menu items, simply swipe up and down to get the actions.
 
 ## License
 
