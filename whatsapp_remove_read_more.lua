@@ -1,6 +1,6 @@
 local manifest = {
-  id = "com.thetextsmith.scripts.sf.whatsapp_clean_messages",
-  name = "WhatsApp clean messages",
+  id = "com.thetextsmith.scripts.sf.remove_read_more",
+  name = "WhatsApp Remove Read More",
   author = "Ishe Chinyoka, the Textsmith",
   minApiVersion = 6,
   testedApiVersion = 6,

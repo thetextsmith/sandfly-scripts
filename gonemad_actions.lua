@@ -1,5 +1,5 @@
 local manifest = {
-  id = "com.thetextsmith.gonemad_actions",
+  id = "com.thetextsmith.scripts.sf.gonemad_actions",
   name = "GoneMAD actions",
   author = "Ishe Chinyoka, The Textsmith",
   minApiVersion = 6,
