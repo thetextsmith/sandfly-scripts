@@ -14,10 +14,10 @@ Custom Lua scripts for the [SandFly Screen Reader](https://github.com/aaron-gh/s
 
 ## Available Scripts
 
-### WhatsApp Clean Messages (`whatsappr_-clean_messages.lua`)
+### WhatsApp Remove Read More (`whatsapp-read-more.lua`)
 Automatically finds and expands all `"Read more"` links inside the currently focused WhatsApp message—including long multi-section digests with up to 17+ nested `"Read more"` spans—without touching neighboring messages or requiring manual taps.
 
-### Gonemad Actions (`gonemad_actions.lua`)
+### Gonemad Actions (`gonemad-actions.lua`)
 
 This one is for the [Gonemad Music Player.](http://gonemadmusicplayer.blogspot.com/) Instead of swiping through both items and their context menu, 
 
